@@ -1,6 +1,6 @@
 # How many resets does an undo map need?
 
-[**Working paper** · 13 pages](Reset-evidence.pdf) · [**Illustrated guide** · 8 pages](Understanding-undo-maps.pdf) · [Mathematical supplement](docs/theory.md) · [Review and revisions](docs/revision.md)
+[**Working paper** · 14 pages](Reset-evidence.pdf) · [**Illustrated guide** · 8 pages](Understanding-undo-maps.pdf) · [Mathematical supplement](docs/theory.md) · [Review and revisions](docs/revision.md)
 
 A robot gets 128 readings from a sensor that might be wired backwards. How much can it learn about the wiring? In a two-state model with eight resets, the best worst-case error is **24.30%** when each episode repeats one sign. It falls to **0.21%** when every frame gives an independent draw. Both experiments have the same matrix of expected features.
 
