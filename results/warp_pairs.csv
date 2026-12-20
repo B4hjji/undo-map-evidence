@@ -1,0 +1,9 @@
+condition,bundles,joint_only,rotation_only,both,neither
+moderate,1280,1,1,1,1277
+strong,1280,19,7,18,1236
+third,1280,152,44,48,1036
+warp-0.1,1280,0,58,0,1222
+warp-0.2,1280,0,284,0,996
+warp0.1,1280,0,37,0,1243
+warp0.2,1280,0,209,0,1071
+white,1280,0,0,0,1280
