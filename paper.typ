@@ -58,7 +58,7 @@
   #v(3pt)
   #text(size: 14pt)[Temporal dependence and reward-free sensor calibration]
   #v(10pt)
-  #text(size: 11.5pt)[#link("https://github.com/B4hjji")[B4hjji] #h(4pt) #emph[(project maintainer)]]
+  #text(size: 11.5pt)[#link("https://github.com/B4hjji")[B4hjji]]
   #v(1pt)
   #text(size: 10pt)[20 December 2026]
 ]
@@ -140,7 +140,7 @@ Fix $n=8$. Individual rows use $k=1$ and timewise averages use $k=8$. As even $H
 
 == Expected loss under the reset distribution
 Return to the persistent sign in §2. A separate exact calculation enumerates the 256 training strings and four deterministic single-step decision tables. Linearity extends the calculation to randomised policies. Under equal priors, the best average loss per step is $p_(n+1)$ because the current reading gives one further sample for predicting $s$ before choosing $a=s y$. Repeating that reading adds nothing. At eight training resets with $b=1/4$, the optimal average loss per step is
-$ p_9 = frac(14369989,67108864) = 0.2166180163 dots.c approx 21.66%. $
+$ p_9 = frac(14536989,67108864) = 0.2166180163 dots.c approx 21.66%. $
 The pre-deployment orientation error is $p_8$ instead.
 
 == Likelihood under random refreshes
@@ -218,7 +218,7 @@ Minimise $sum_j q_j L_j$ over probability vectors with $sum_j j q_j <= C$. A ver
 
 == Comparison with a physics-based estimator
 
-An internal AI reviewer tried a physical model on the original data and suggested choosing one calibration episode with probability 0.35 and two otherwise. We fixed this mixture before drawing a fresh set of 4,096 bundles per schedule. We reused the five models and thresholds from §6. Each comparison shares the same noisy paths. This exploratory comparison covers the tested 0.73 rad offset at noise level 0.03 rad. The physical fit uses a discrete starting grid, so other offsets may give different results.
+One of the AI agents challenging the draft tried a physical model on the original data and suggested choosing one calibration episode with probability 0.35 and two otherwise. We fixed this mixture before drawing a fresh set of 4,096 bundles per schedule. We reused the five models and thresholds from §6. Each comparison shares the same noisy paths. This exploratory comparison covers the tested 0.73 rad offset at noise level 0.03 rad. The physical fit uses a discrete starting grid, so other offsets may give different results.
 
 The alternative runs the offset-only solver in §8 with one or two paths, each with its own initial angle and velocity. It knows the simulator equations at deployment. The neural estimator uses learned weights. Their computational costs differ. The comparison counts only resets. We integrate out the advance coin, so each bundle contributes 0.35 times its one-path failure indicator plus 0.65 times its two-path indicator.
 
@@ -304,9 +304,7 @@ The search found prior work on trajectory matching, dependent samples, Markov te
 #heading(numbering:none)[Reproducibility and disclosure]
 Run the repository script #raw("./reproduce.sh") under Python 3.12. The archive includes simulation code, frozen plans, trial data, summary tables and tests. Appendix A gives the exact arithmetic and file locations. A dual optimisation calculation checks the advance-budget comparison. A clean checkout reproduced the results on the same machine. All empirical results come from simulations. The protocols were fixed locally in stages, without public preregistration.
 
-#small[AI was used as a tool to assist with writing and creating some of the code for the experiments (NeoHorse 1 9B GGUF and Qwen 3.5 4B GGUF), while oversight and most of the work remained with humans. Three AI agents challenged the draft. No BU affiliation, author endorsement or claim of priority is implied. All reported experimental outcomes are simulated.]
-
-The maintainer credit identifies the repository account.
+AI was used as a tool to assist with writing and creating some of the code for the experiments (NeoHorse 1 9B GGUF and Qwen 3.5 4B GGUF), while oversight and most of the work remained with humans. Three AI agents challenged the draft. The project has no affiliation with Boston University.
 
 #heading(numbering: none)[References]
 #set text(size: 10.4pt)
