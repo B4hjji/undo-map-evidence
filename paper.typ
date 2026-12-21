@@ -298,7 +298,7 @@ The two-state example separates action coverage from information about the map. 
 
 The exact result concerns successive observations per episode under the feature-only interpretation of [1]. A fresh simulator for each time coordinate, privileged target labels or paired states would change the inference problem. The projected bound concerns a different estimator. The experiments use independently implemented controls and restricted comparisons. They do not reproduce the published LUMOS benchmarks or invalidate their measured returns.
 
-The search found prior work on trajectory matching, dependent samples, Markov testing and risk calibration. An earlier ICLR review questioned identifiability [8]. A NeurIPS reviewer flagged high variance under stochastic dynamics [9]. The authors acknowledged the concern and clarified how rollouts start. The public exchanges inspected contained no matching full-rank counterexample. Neither search coverage nor numerical checks establish priority. Three AI agents challenged the draft. Publication priority remains unestablished.
+The search found prior work on trajectory matching, dependent samples, Markov testing and risk calibration. An earlier ICLR review questioned identifiability [8]. A NeurIPS reviewer flagged high variance under stochastic dynamics [9]. The authors acknowledged the concern and clarified how rollouts start. The public exchanges inspected contained no matching full-rank counterexample. Neither search coverage nor numerical checks establish priority. Publication priority remains unestablished.
 
 #pagebreak()
 #heading(numbering:none)[Reproducibility and disclosure]
