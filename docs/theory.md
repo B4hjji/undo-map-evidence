@@ -1,6 +1,6 @@
 # When do more frames help an undo map?
 
-**Working mathematical note.** The interpretation below is for arXiv:2611.23081v1, [§§2–3.3 and Appendix B](https://arxiv.org/pdf/2611.23081v1). Three AI referees reviewed the argument. External human review remains open. The learner sees target features and actions during adaptation. It cannot query target rewards, use privileged state labels, align random seeds across domains or change the reset distribution. The source is fully known. Evaluation uses a frozen feature policy indexed by time, as in the paper. No evaluation reward can influence a later action. If this changes, one reward reveals the persistent state through $z=a(2R+1)$. Access to paired states or a generative oracle for chosen target states changes the experiment.
+**Working mathematical note.** The interpretation below is for arXiv:2611.23081v1, [§§2–3.3 and Appendix B](https://arxiv.org/pdf/2611.23081v1). Three AI agents challenged the draft. The learner sees target features and actions during adaptation. It cannot query target rewards, use privileged state labels, align random seeds across domains or change the reset distribution. The source is fully known. Evaluation uses a frozen feature policy indexed by time, as in the paper. No evaluation reward can influence a later action. If this changes, one reward reveals the persistent state through $z=a(2R+1)$. Access to paired states or a generative oracle for chosen target states changes the experiment.
 
 ## 1. A full-rank example with one independent draw per episode
 

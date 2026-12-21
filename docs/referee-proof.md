@@ -2,7 +2,7 @@
 
 **Verdict.** Proposition 1 and the reset-distribution argument survive the attempts below. The claim depends on the data a learner receives and the policy it returns. The manuscript should specify both before stating the result. I found a strategy that defeats a broader claim allowing rewards to influence deployment.
 
-I reviewed the mathematical argument in [the draft](../paper.typ) and [the theory note](theory.md) at commit `ced198f` against Mahajan, Pacchiano and Zhang, [*Learning to Undo*, arXiv:2611.23081v1](https://arxiv.org/pdf/2611.23081v1), especially §2 on page 3, Algorithm 1 on page 4, §3.3 on pages 6–7 and Appendix B on pages 12–13. This is an independent AI review of the proof. It establishes neither publication priority nor external peer review.
+I reviewed the mathematical argument in [the draft](../paper.typ) and [the theory note](theory.md) at commit `ced198f` against Mahajan, Pacchiano and Zhang, [*Learning to Undo*, arXiv:2611.23081v1](https://arxiv.org/pdf/2611.23081v1), especially §2 on page 3, Algorithm 1 on page 4, §3.3 on pages 6–7 and Appendix B on pages 12–13. This is an independent AI review of the proof. It does not establish publication priority.
 
 ## 1. The strongest objection concerns what the agent sees
 

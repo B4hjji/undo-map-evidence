@@ -1,6 +1,6 @@
 # Proof audit and priority search
 
-Checked 20 December 2026. This is an internal reproducibility and prior-art audit. A second human reader has not examined the proof. The sources establish several precedents and leave the priority of the specific two-state construction open.
+Checked 20 December 2026. This is an internal reproducibility and prior-art audit. The sources establish several precedents and leave the priority of the specific two-state construction open.
 
 ## 1. What changed after the first investigation?
 

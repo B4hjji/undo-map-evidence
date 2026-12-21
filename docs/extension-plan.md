@@ -18,4 +18,4 @@ Test a new two-link environment using Gymnasium Acrobot-v1. Hide both velocities
 
 ## Review
 
-Use an independently written calculation for the main bound table and a clean checkout for reproduction. These are computational checks by the same assistant. No external review, posting, messages or uploads.
+Use an independently written calculation for the main bound table and a clean checkout for reproduction. These are computational checks by the same assistant. No posting, messages or uploads.

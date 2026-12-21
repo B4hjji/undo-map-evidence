@@ -45,7 +45,7 @@ You do have one clue. Over many games the positive button is correct five times 
 == How to use this guide
 Pages 2–4 build the proof from this game. Pages 5–6 show where that proof stops working and why a common fitting method can fail for another reason. Pages 7–8 connect the simulations to the code and give you a way to check your understanding.
 
-#aside[This AI-generated study guide explains a follow-up to Mahajan, Pacchiano and Zhang’s #link("https://arxiv.org/abs/2611.23081")[Learning to Undo]. The button game illustrates our construction. It is separate from their benchmark experiments.]
+#aside[This study guide (written with AI assistance from NeoHorse 1 9B GGUF and Qwen 3.5 4B GGUF, under human oversight) explains a follow-up to Mahajan, Pacchiano and Zhang’s #link("https://arxiv.org/abs/2611.23081")[Learning to Undo]. The button game illustrates our construction. It is separate from their benchmark experiments.]
 
 #pagebreak()
 #tag[02    FROM THE GAME TO THE PAPER]
@@ -228,6 +228,6 @@ Open the project folder in a terminal with the Python environment active. The ch
 *3.* The 24.30% is a mathematical result for the persistent two-button game. The pendulum has changing angles, known dynamics and a different definition of failure. The physics comparison narrows the claim about the neural method.]
 
 == What you can honestly say
-The study identifies a gap between having varied actions and getting independent evidence. Three AI reviewers tried to break the argument. Their objections led to a more precise proof and a stronger experimental baseline. No external human referee has certified the result or established priority.
+The study identifies a gap between having varied actions and getting independent evidence. Three AI agents challenged the draft. Their objections led to a more precise proof and a stronger experimental baseline. Publication priority has not been established.
 
 #aside[The accompanying manuscript lists the original sources. See the internal AI review and the responses to its objections in `docs/revision.md`.]

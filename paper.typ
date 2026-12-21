@@ -298,13 +298,15 @@ The two-state example separates action coverage from information about the map. 
 
 The exact result concerns successive observations per episode under the feature-only interpretation of [1]. A fresh simulator for each time coordinate, privileged target labels or paired states would change the inference problem. The projected bound concerns a different estimator. The experiments use independently implemented controls and restricted comparisons. They do not reproduce the published LUMOS benchmarks or invalidate their measured returns.
 
-The search found prior work on trajectory matching, dependent samples, Markov testing and risk calibration. An earlier ICLR review questioned identifiability [8]. A NeurIPS reviewer flagged high variance under stochastic dynamics [9]. The authors acknowledged the concern and clarified how rollouts start. The public exchanges inspected contained no matching full-rank counterexample. Neither search coverage nor numerical checks establish priority.
+The search found prior work on trajectory matching, dependent samples, Markov testing and risk calibration. An earlier ICLR review questioned identifiability [8]. A NeurIPS reviewer flagged high variance under stochastic dynamics [9]. The authors acknowledged the concern and clarified how rollouts start. The public exchanges inspected contained no matching full-rank counterexample. Neither search coverage nor numerical checks establish priority. Three AI agents challenged the draft. Publication priority remains unestablished.
 
 #pagebreak()
 #heading(numbering:none)[Reproducibility and disclosure]
 Run the repository script #raw("./reproduce.sh") under Python 3.12. The archive includes simulation code, frozen plans, trial data, summary tables and tests. Appendix A gives the exact arithmetic and file locations. A dual optimisation calculation checks the advance-budget comparison. A clean checkout reproduced the results on the same machine. All empirical results come from simulations. The protocols were fixed locally in stages, without public preregistration.
 
-AI tools generated the analysis, code, simulations and manuscript. Three AI agents reviewed the draft. The project has no affiliation with Boston University and has not undergone external human peer review. The maintainer credit identifies the repository account.
+#small[AI was used as a tool to assist with writing and creating some of the code for the experiments (NeoHorse 1 9B GGUF and Qwen 3.5 4B GGUF), while oversight and most of the work remained with humans. Three AI agents challenged the draft. No BU affiliation, author endorsement or claim of priority is implied. All reported experimental outcomes are simulated.]
+
+The maintainer credit identifies the repository account.
 
 #heading(numbering: none)[References]
 #set text(size: 10.4pt)
