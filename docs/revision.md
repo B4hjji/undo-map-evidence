@@ -44,11 +44,11 @@ python experiments/challenge.py
 python experiments/review_summary.py
 ```
 
-The first two commands check the mathematics and numerical edge cases. The third retrains the matched models and regenerates the new paired records. The last reconstructs the bootstrap and paired failure counts. The [README](../README.md) explains the complete replay. The [study guide](../Understanding-undo-maps.pdf) works through the reasoning by hand.
+The first two commands check the mathematics and numerical edge cases. The third retrains the matched models and regenerates the new paired records. The last reconstructs the bootstrap and paired failure counts. The [README](../README.md) explains the complete replay.
 
 The [previous literature search](review.md) documents nearby questions about identifiability and stochastic rollouts. The new construction was developed during internal review. Neither example has an established priority claim. The review required no upload, submission or contact with the authors.
 
-**Final replay.** A fresh local checkout of computational revision `0696c67` used the existing pinned Python environment. With the results directory moved aside, the suite passed all 23 tests and regenerated the tracked simulation outputs in about 82 seconds. Both PDFs rebuilt byte for byte. Git reported no differences. This checks reproducibility on the same computer.
+**Final replay.** A fresh local checkout of computational revision `0696c67` used the existing pinned Python environment. With the results directory moved aside, the suite passed all 23 tests and regenerated the tracked simulation outputs in about 82 seconds. The rebuilt paper PDF matched the original byte for byte. Git reported no differences. This checks reproducibility on the same computer.
 
 
 ## 4. Checks against two further sets of comments

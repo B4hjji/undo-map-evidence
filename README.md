@@ -1,6 +1,6 @@
 # How many resets does an undo map need?
 
-[**Working paper** · 12 pages](Reset-evidence.pdf) · [**Illustrated guide** · 8 pages](Understanding-undo-maps.pdf) · [Mathematical supplement](docs/theory.md) · [Review and revisions](docs/revision.md)
+[**Working paper** · 12 pages](Reset-evidence.pdf) · [Mathematical supplement](docs/theory.md) · [Review and revisions](docs/revision.md)
 
 A robot gets 128 readings from a sensor that might be wired backwards. How much can it learn about the wiring? In a two-state model with eight resets, the best worst-case error is **24.30%** when each episode repeats one sign. It falls to **0.21%** when every frame gives an independent draw. Both experiments have the same matrix of expected features.
 
@@ -37,7 +37,7 @@ python -m pip install -r requirements.txt
 ./reproduce.sh
 ```
 
-Run only the 23 tests with `python -m unittest discover -s experiments -v`. To rebuild the PDFs from [paper.typ](paper.typ) and [guide.typ](guide.typ), install the separate typesetting dependency and compile both files.
+Run only the 23 tests with `python -m unittest discover -s experiments -v`. To rebuild the paper from [paper.typ](paper.typ), install the typesetting dependency and run the build script.
 
 ```sh
 python -m pip install -r requirements-paper.txt
