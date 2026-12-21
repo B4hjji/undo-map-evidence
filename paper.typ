@@ -304,7 +304,7 @@ The search found prior work on trajectory matching, dependent samples, Markov te
 #heading(numbering:none)[Reproducibility and disclosure]
 Run the repository script #raw("./reproduce.sh") under Python 3.12. The archive includes simulation code, frozen plans, trial data, summary tables and tests. Appendix A gives the exact arithmetic and file locations. A dual optimisation calculation checks the advance-budget comparison. A clean checkout reproduced the results on the same machine. All empirical results come from simulations. The protocols were fixed locally in stages, without public preregistration.
 
-AI was used as a tool to assist with writing and creating some of the code for the experiments (NeoHorse 1 9B GGUF and Qwen 3.5 4B GGUF), while oversight and most of the work remained with humans. Three AI agents challenged the draft. The project has no affiliation with Boston University.
+AI tools (NeoHorse 1 9B GGUF and Qwen 3.5 4B GGUF) helped with writing, parts of the mathematical analysis and some of the code for the experiments. Humans oversaw the project and did most of the work. Three AI agents challenged the draft. The project has no affiliation with Boston University.
 
 #heading(numbering: none)[References]
 #set text(size: 10.4pt)

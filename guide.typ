@@ -45,7 +45,7 @@ You do have one clue. Over many games the positive button is correct five times 
 == How to use this guide
 Pages 2–4 build the proof from this game. Pages 5–6 show where that proof stops working and why a common fitting method can fail for another reason. Pages 7–8 connect the simulations to the code and give you a way to check your understanding.
 
-#aside[This study guide (written with AI assistance from NeoHorse 1 9B GGUF and Qwen 3.5 4B GGUF, under human oversight) explains a follow-up to Mahajan, Pacchiano and Zhang’s #link("https://arxiv.org/abs/2611.23081")[Learning to Undo]. The button game illustrates our construction. It is separate from their benchmark experiments.]
+#aside[This study guide explains a follow-up to Mahajan, Pacchiano and Zhang’s #link("https://arxiv.org/abs/2611.23081")[Learning to Undo]. The button game illustrates our construction. It is separate from their benchmark experiments. Under human oversight, AI tools (NeoHorse 1 9B GGUF and Qwen 3.5 4B GGUF) helped with writing and parts of the mathematical analysis.]
 
 #pagebreak()
 #tag[02    FROM THE GAME TO THE PAPER]
